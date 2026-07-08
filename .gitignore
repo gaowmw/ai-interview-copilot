@@ -36,3 +36,20 @@ build/
 
 ### Mac OS ###
 .DS_Store
+Thumbs.db
+
+# Docker
+docker-data/
+
+# PostgreSQL
+postgres-data/
+
+# Logs
+logs/
+*.log
+
+# Environment
+.env
+
+# Node
+node_modules/
